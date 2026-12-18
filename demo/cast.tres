@@ -1,0 +1,848 @@
+[gd_resource type="Resource" script_class="MumblishVoiceBank" format=3 uid="uid://bxsa2h8mofv2v"]
+
+[ext_resource type="Script" uid="uid://dwlhphwuf3doq" path="res://addons/mumblish/runtime/reaction.gd" id="1_e8f8s"]
+[ext_resource type="Script" uid="uid://bwkwhdl4pvoj8" path="res://addons/mumblish/runtime/bank.gd" id="2_y00lg"]
+[ext_resource type="AudioStream" uid="uid://cimyxolphkqcy" path="res://demo/cast-samples/slot-01-high-ah.wav" id="3_cq6xa"]
+[ext_resource type="AudioStream" uid="uid://b5rrwgvxrtahk" path="res://demo/cast-samples/slot-01-high-ee.wav" id="4_l2wvu"]
+[ext_resource type="AudioStream" uid="uid://ct5yq8quqg3d4" path="res://demo/cast-samples/slot-01-high-eh.wav" id="5_l12qd"]
+[ext_resource type="AudioStream" uid="uid://djttau2ut1kfr" path="res://demo/cast-samples/slot-01-high-ih.wav" id="6_vue2r"]
+[ext_resource type="AudioStream" uid="uid://bh5bd8you842d" path="res://demo/cast-samples/slot-01-high-mm.wav" id="7_fyxxg"]
+[ext_resource type="AudioStream" uid="uid://b8nharybllki2" path="res://demo/cast-samples/slot-01-high-oh.wav" id="8_qbxl8"]
+[ext_resource type="AudioStream" uid="uid://dndp7hc5lhe8c" path="res://demo/cast-samples/slot-01-high-ooh.wav" id="9_hxpll"]
+[ext_resource type="AudioStream" uid="uid://cqfdv2qv1ut45" path="res://demo/cast-samples/slot-01-high-uh.wav" id="10_4fkm4"]
+[ext_resource type="AudioStream" uid="uid://d3jqnyv32tbnq" path="res://demo/cast-samples/slot-01-normal-ah.wav" id="11_3ynqt"]
+[ext_resource type="AudioStream" uid="uid://scguq1ynshn3" path="res://demo/cast-samples/slot-01-normal-ee.wav" id="12_i31xc"]
+[ext_resource type="AudioStream" uid="uid://bptlx3qmx1y3w" path="res://demo/cast-samples/slot-01-normal-eh.wav" id="13_1cu4a"]
+[ext_resource type="AudioStream" uid="uid://dhlwhin72vj7m" path="res://demo/cast-samples/slot-01-normal-ih.wav" id="14_iim6w"]
+[ext_resource type="AudioStream" uid="uid://bgkpakf0t73fb" path="res://demo/cast-samples/slot-01-normal-mm.wav" id="15_2lx3h"]
+[ext_resource type="AudioStream" uid="uid://cj172etftr20k" path="res://demo/cast-samples/slot-01-normal-oh.wav" id="16_3f0wv"]
+[ext_resource type="AudioStream" uid="uid://u5dxxfpga554" path="res://demo/cast-samples/slot-01-normal-ooh.wav" id="17_poubu"]
+[ext_resource type="AudioStream" uid="uid://c2owf8r6mly63" path="res://demo/cast-samples/slot-01-normal-uh.wav" id="18_ayl7s"]
+[ext_resource type="AudioStream" uid="uid://cbgnbrvm33yq2" path="res://demo/cast-samples/slot-02-high-ah.wav" id="19_kba1r"]
+[ext_resource type="AudioStream" uid="uid://bjecf1ggn1sex" path="res://demo/cast-samples/slot-02-high-ee.wav" id="20_rbewr"]
+[ext_resource type="AudioStream" uid="uid://yokems3sorrw" path="res://demo/cast-samples/slot-02-high-eh.wav" id="21_1srjn"]
+[ext_resource type="AudioStream" uid="uid://bynyvagw8f45e" path="res://demo/cast-samples/slot-02-high-ih.wav" id="22_kjigf"]
+[ext_resource type="AudioStream" uid="uid://bxox847wpmqqj" path="res://demo/cast-samples/slot-02-high-mm.wav" id="23_6khww"]
+[ext_resource type="AudioStream" uid="uid://di0cdgmpbybpl" path="res://demo/cast-samples/slot-02-high-oh.wav" id="24_2djtn"]
+[ext_resource type="AudioStream" uid="uid://b2vwkup4che3k" path="res://demo/cast-samples/slot-02-high-ooh.wav" id="25_w4g7o"]
+[ext_resource type="AudioStream" uid="uid://bsy3in1x316oc" path="res://demo/cast-samples/slot-02-high-uh.wav" id="26_vkckh"]
+[ext_resource type="AudioStream" uid="uid://dwr38hmr0qroo" path="res://demo/cast-samples/slot-02-normal-ah.wav" id="27_if0c0"]
+[ext_resource type="AudioStream" uid="uid://b5usewpvts1pt" path="res://demo/cast-samples/slot-02-normal-ee.wav" id="28_bcsqk"]
+[ext_resource type="AudioStream" uid="uid://d4rqlrtkw0fw" path="res://demo/cast-samples/slot-02-normal-eh.wav" id="29_1ri2q"]
+[ext_resource type="AudioStream" uid="uid://ci7vhis5wyor4" path="res://demo/cast-samples/slot-02-normal-ih.wav" id="30_w6hsv"]
+[ext_resource type="AudioStream" uid="uid://cme3o2uix6uk6" path="res://demo/cast-samples/slot-02-normal-mm.wav" id="31_olnm2"]
+[ext_resource type="AudioStream" uid="uid://cnuinn5jr0lkv" path="res://demo/cast-samples/slot-02-normal-oh.wav" id="32_sfvob"]
+[ext_resource type="AudioStream" uid="uid://codrv6nl5laix" path="res://demo/cast-samples/slot-02-normal-ooh.wav" id="33_gkqec"]
+[ext_resource type="AudioStream" uid="uid://bmlnqc7rtpsxw" path="res://demo/cast-samples/slot-02-normal-uh.wav" id="34_lpmck"]
+[ext_resource type="AudioStream" uid="uid://nkbhlpcyk7w5" path="res://demo/cast-samples/slot-03-high-ah.wav" id="35_gsbhq"]
+[ext_resource type="AudioStream" uid="uid://clmgq6w86nvwi" path="res://demo/cast-samples/slot-03-high-ee.wav" id="36_422fa"]
+[ext_resource type="AudioStream" uid="uid://clavk4ef5tnbn" path="res://demo/cast-samples/slot-03-high-eh.wav" id="37_m87mt"]
+[ext_resource type="AudioStream" uid="uid://c4sygeu7jjbo7" path="res://demo/cast-samples/slot-03-high-ih.wav" id="38_q3dbl"]
+[ext_resource type="AudioStream" uid="uid://cdmafuqoillqj" path="res://demo/cast-samples/slot-03-high-mm.wav" id="39_i0jnp"]
+[ext_resource type="AudioStream" uid="uid://h0dmdpqxwi7n" path="res://demo/cast-samples/slot-03-high-oh.wav" id="40_5qx6g"]
+[ext_resource type="AudioStream" uid="uid://38w118l0rxqe" path="res://demo/cast-samples/slot-03-high-ooh.wav" id="41_ft1ld"]
+[ext_resource type="AudioStream" uid="uid://5sq2lt3x001j" path="res://demo/cast-samples/slot-03-high-uh.wav" id="42_wxdsk"]
+[ext_resource type="AudioStream" uid="uid://n2hrs2oqrfh0" path="res://demo/cast-samples/slot-03-normal-ah.wav" id="43_l0n7i"]
+[ext_resource type="AudioStream" uid="uid://crwfgqad6muek" path="res://demo/cast-samples/slot-03-normal-ee.wav" id="44_vuc53"]
+[ext_resource type="AudioStream" uid="uid://bb1tb1yekwkpx" path="res://demo/cast-samples/slot-03-normal-eh.wav" id="45_2px4e"]
+[ext_resource type="AudioStream" uid="uid://g6lhtd04c03t" path="res://demo/cast-samples/slot-03-normal-ih.wav" id="46_nc0hs"]
+[ext_resource type="AudioStream" uid="uid://c11ep3d8a7a46" path="res://demo/cast-samples/slot-03-normal-mm.wav" id="47_0ppxo"]
+[ext_resource type="AudioStream" uid="uid://dvoo4n6ab3h5i" path="res://demo/cast-samples/slot-03-normal-oh.wav" id="48_kt3of"]
+[ext_resource type="AudioStream" uid="uid://ncaovb4p2xnf" path="res://demo/cast-samples/slot-03-normal-ooh.wav" id="49_sv3ud"]
+[ext_resource type="AudioStream" uid="uid://bjhom1g3orcaq" path="res://demo/cast-samples/slot-03-normal-uh.wav" id="50_o88um"]
+[ext_resource type="AudioStream" uid="uid://g35ipbcgb2fh" path="res://demo/cast-samples/slot-04-high-ah.wav" id="51_rbvyy"]
+[ext_resource type="AudioStream" uid="uid://cuysg7b2hjfgc" path="res://demo/cast-samples/slot-04-high-ee.wav" id="52_kg87x"]
+[ext_resource type="AudioStream" uid="uid://bn4e4d1yxhv3f" path="res://demo/cast-samples/slot-04-high-eh.wav" id="53_o1li1"]
+[ext_resource type="AudioStream" uid="uid://daihsmln6841p" path="res://demo/cast-samples/slot-04-high-ih.wav" id="54_2mrud"]
+[ext_resource type="AudioStream" uid="uid://blc0s4oq3mcnx" path="res://demo/cast-samples/slot-04-high-mm.wav" id="55_ina8j"]
+[ext_resource type="AudioStream" uid="uid://bkro2ckfjcu4m" path="res://demo/cast-samples/slot-04-high-oh.wav" id="56_ibjvp"]
+[ext_resource type="AudioStream" uid="uid://b8wpn80x5iy02" path="res://demo/cast-samples/slot-04-high-ooh.wav" id="57_e6chd"]
+[ext_resource type="AudioStream" uid="uid://cce5rgb756agl" path="res://demo/cast-samples/slot-04-high-uh.wav" id="58_exjmc"]
+[ext_resource type="AudioStream" uid="uid://cy8jwnlq73cvl" path="res://demo/cast-samples/slot-04-normal-ah.wav" id="59_g3kio"]
+[ext_resource type="AudioStream" uid="uid://cn02np3o7nit3" path="res://demo/cast-samples/slot-04-normal-ee.wav" id="60_gk4fm"]
+[ext_resource type="AudioStream" uid="uid://drb1ojqsuev05" path="res://demo/cast-samples/slot-04-normal-eh.wav" id="61_3x3gc"]
+[ext_resource type="AudioStream" uid="uid://nem7jtfuk4a2" path="res://demo/cast-samples/slot-04-normal-ih.wav" id="62_wk11w"]
+[ext_resource type="AudioStream" uid="uid://0ytp44t7qsi4" path="res://demo/cast-samples/slot-04-normal-mm.wav" id="63_f01er"]
+[ext_resource type="AudioStream" uid="uid://cwuq7yb3n6h26" path="res://demo/cast-samples/slot-04-normal-oh.wav" id="64_w1jyn"]
+[ext_resource type="AudioStream" uid="uid://j5kngiekhaoc" path="res://demo/cast-samples/slot-04-normal-ooh.wav" id="65_walv7"]
+[ext_resource type="AudioStream" uid="uid://behyl550xljg4" path="res://demo/cast-samples/slot-04-normal-uh.wav" id="66_hu2mu"]
+[ext_resource type="AudioStream" uid="uid://crjk8mmwvwdtl" path="res://demo/cast-samples/slot-05-high-ah.wav" id="67_h0f6t"]
+[ext_resource type="AudioStream" uid="uid://cxct8wut21av" path="res://demo/cast-samples/slot-05-high-ee.wav" id="68_ls1so"]
+[ext_resource type="AudioStream" uid="uid://nsm1oxpiil2f" path="res://demo/cast-samples/slot-05-high-eh.wav" id="69_5nhuk"]
+[ext_resource type="AudioStream" uid="uid://b0qkjudj3njer" path="res://demo/cast-samples/slot-05-high-ih.wav" id="70_o5lbp"]
+[ext_resource type="AudioStream" uid="uid://cg425g24ktvto" path="res://demo/cast-samples/slot-05-high-mm.wav" id="71_lfevq"]
+[ext_resource type="AudioStream" uid="uid://dy55bnrcgo1oa" path="res://demo/cast-samples/slot-05-high-oh.wav" id="72_xa5e0"]
+[ext_resource type="AudioStream" uid="uid://dbkjbcnsdcvha" path="res://demo/cast-samples/slot-05-high-ooh.wav" id="73_eg8bl"]
+[ext_resource type="AudioStream" uid="uid://cqesa4tuvd7vo" path="res://demo/cast-samples/slot-05-high-uh.wav" id="74_b38pj"]
+[ext_resource type="AudioStream" uid="uid://rkf2l01758tv" path="res://demo/cast-samples/slot-05-normal-ah.wav" id="75_c0lte"]
+[ext_resource type="AudioStream" uid="uid://c0lefau8xntnu" path="res://demo/cast-samples/slot-05-normal-ee.wav" id="76_ej7ux"]
+[ext_resource type="AudioStream" uid="uid://dy87uwl7ft3j3" path="res://demo/cast-samples/slot-05-normal-eh.wav" id="77_conl8"]
+[ext_resource type="AudioStream" uid="uid://r10rhmwt7rb" path="res://demo/cast-samples/slot-05-normal-ih.wav" id="78_ee8vd"]
+[ext_resource type="AudioStream" uid="uid://dcfh2a7s8tlkh" path="res://demo/cast-samples/slot-05-normal-mm.wav" id="79_38aur"]
+[ext_resource type="AudioStream" uid="uid://dbktox2puvoje" path="res://demo/cast-samples/slot-05-normal-oh.wav" id="80_npsqp"]
+[ext_resource type="AudioStream" uid="uid://clokjld4r1jyn" path="res://demo/cast-samples/slot-05-normal-ooh.wav" id="81_y8ctj"]
+[ext_resource type="AudioStream" uid="uid://8faiii4eufx4" path="res://demo/cast-samples/slot-05-normal-uh.wav" id="82_37543"]
+[ext_resource type="AudioStream" uid="uid://gr6ltkuhuxxv" path="res://demo/cast-samples/slot-06-high-ah.wav" id="83_4a26j"]
+[ext_resource type="AudioStream" uid="uid://cjldow5d6tdka" path="res://demo/cast-samples/slot-06-high-ee.wav" id="84_u7ntr"]
+[ext_resource type="AudioStream" uid="uid://bf6cpoodslkon" path="res://demo/cast-samples/slot-06-high-eh.wav" id="85_au78h"]
+[ext_resource type="AudioStream" uid="uid://cdw4e6hlxilaj" path="res://demo/cast-samples/slot-06-high-ih.wav" id="86_vad3q"]
+[ext_resource type="AudioStream" uid="uid://ekw4cenk4sml" path="res://demo/cast-samples/slot-06-high-mm.wav" id="87_68sj0"]
+[ext_resource type="AudioStream" uid="uid://dqrxbqa5p2ull" path="res://demo/cast-samples/slot-06-high-oh.wav" id="88_ckfua"]
+[ext_resource type="AudioStream" uid="uid://iau55wnc5wk2" path="res://demo/cast-samples/slot-06-high-ooh.wav" id="89_vy51g"]
+[ext_resource type="AudioStream" uid="uid://c8k1as2ictj3p" path="res://demo/cast-samples/slot-06-high-uh.wav" id="90_wqd8e"]
+[ext_resource type="AudioStream" uid="uid://clmb3ih6fpfvc" path="res://demo/cast-samples/slot-06-normal-ah.wav" id="91_xunia"]
+[ext_resource type="AudioStream" uid="uid://ddxm2ho0jrumj" path="res://demo/cast-samples/slot-06-normal-ee.wav" id="92_f0lrc"]
+[ext_resource type="AudioStream" uid="uid://c5aici74jrgto" path="res://demo/cast-samples/slot-06-normal-eh.wav" id="93_ffr4k"]
+[ext_resource type="AudioStream" uid="uid://uarngiheasy6" path="res://demo/cast-samples/slot-06-normal-ih.wav" id="94_2x0l8"]
+[ext_resource type="AudioStream" uid="uid://dk4ccxf778may" path="res://demo/cast-samples/slot-06-normal-mm.wav" id="95_j6cgm"]
+[ext_resource type="AudioStream" uid="uid://dr2rogvgjhfyd" path="res://demo/cast-samples/slot-06-normal-oh.wav" id="96_46ef5"]
+[ext_resource type="AudioStream" uid="uid://dde4qvg2goocr" path="res://demo/cast-samples/slot-06-normal-ooh.wav" id="97_nurfk"]
+[ext_resource type="AudioStream" uid="uid://c66wemfdlfsle" path="res://demo/cast-samples/slot-06-normal-uh.wav" id="98_n5mxd"]
+
+[sub_resource type="Resource" id="Resource_k5te1"]
+script = ExtResource("1_e8f8s")
+name = &"Alarmed"
+beats = Array[Dictionary]([{
+"bend": 1.0,
+"end": 6.0,
+"gain": 64.0,
+"gap": 0.0,
+"join": "catch",
+"ms": 115.0,
+"shake": 0.0,
+"start": 3.0,
+"v": "ah"
+}, {
+"bend": 2.0,
+"end": 8.0,
+"gain": 76.0,
+"gap": 32.0,
+"join": "catch",
+"ms": 145.0,
+"shake": 0.0,
+"start": 5.0,
+"v": "ah"
+}, {
+"bend": 4.0,
+"end": 5.0,
+"gain": 99.0,
+"gap": 38.0,
+"join": "catch",
+"ms": 352.0,
+"shake": 22.0,
+"start": 7.0,
+"v": "ah"
+}])
+
+[sub_resource type="Resource" id="Resource_pdpuv"]
+script = ExtResource("1_e8f8s")
+name = &"Celebrating"
+beats = Array[Dictionary]([{
+"bend": -1.0,
+"end": 5.0,
+"gain": 71.0,
+"gap": 0.0,
+"join": "soft",
+"ms": 192.0,
+"shake": 0.0,
+"start": 1.0,
+"v": "ooh"
+}, {
+"bend": 2.0,
+"end": 9.0,
+"gain": 87.0,
+"gap": -45.0,
+"join": "glide",
+"ms": 227.0,
+"shake": 0.0,
+"start": 4.0,
+"v": "ee"
+}, {
+"bend": 3.0,
+"end": 3.0,
+"gain": 93.0,
+"gap": 58.0,
+"join": "catch",
+"ms": 448.0,
+"shake": 12.0,
+"start": 8.0,
+"v": "ooh"
+}])
+
+[sub_resource type="Resource" id="Resource_c6s3g"]
+script = ExtResource("1_e8f8s")
+name = &"Complaining"
+beats = Array[Dictionary]([{
+"bend": 3.0,
+"end": -2.0,
+"gain": 91.0,
+"gap": 0.0,
+"join": "soft",
+"ms": 342.0,
+"shake": 0.0,
+"start": 3.0,
+"v": "oh"
+}, {
+"bend": 0.0,
+"end": 2.0,
+"gain": 60.0,
+"gap": 25.0,
+"join": "soft",
+"ms": 135.0,
+"shake": 0.0,
+"start": -1.0,
+"v": "ih"
+}, {
+"bend": -1.0,
+"end": -3.0,
+"gain": 81.0,
+"gap": -16.0,
+"join": "glide",
+"ms": 392.0,
+"shake": 0.0,
+"start": 3.0,
+"v": "ah"
+}])
+
+[sub_resource type="Resource" id="Resource_wmnyp"]
+script = ExtResource("1_e8f8s")
+name = &"Confused"
+beats = Array[Dictionary]([{
+"bend": -1.0,
+"end": -4.0,
+"gain": 55.0,
+"gap": 0.0,
+"join": "soft",
+"ms": 245.0,
+"shake": 0.0,
+"start": -2.0,
+"v": "mm"
+}, {
+"bend": -2.0,
+"end": 6.0,
+"gain": 78.0,
+"gap": -55.0,
+"join": "glide",
+"ms": 320.0,
+"shake": 0.0,
+"start": -3.0,
+"v": "eh"
+}])
+
+[sub_resource type="Resource" id="Resource_1w7ke"]
+script = ExtResource("1_e8f8s")
+name = &"Frustrated"
+beats = Array[Dictionary]([{
+"bend": -2.0,
+"end": 1.0,
+"gain": 60.0,
+"gap": 0.0,
+"join": "soft",
+"ms": 168.0,
+"shake": 0.0,
+"start": -2.0,
+"v": "mm"
+}, {
+"bend": 1.0,
+"end": -6.0,
+"gain": 99.0,
+"gap": -18.0,
+"join": "catch",
+"ms": 385.0,
+"shake": 30.0,
+"start": 5.0,
+"v": "uh"
+}])
+
+[sub_resource type="Resource" id="Resource_3txmk"]
+script = ExtResource("1_e8f8s")
+name = &"Hurt"
+beats = Array[Dictionary]([{
+"bend": 0.0,
+"end": 1.0,
+"gain": 98.0,
+"gap": 0.0,
+"join": "catch",
+"ms": 117.0,
+"shake": 0.0,
+"start": 6.0,
+"v": "ah"
+}, {
+"bend": -2.0,
+"end": -6.0,
+"gain": 54.0,
+"gap": -23.0,
+"join": "glide",
+"ms": 258.0,
+"shake": 35.0,
+"start": 1.0,
+"v": "mm"
+}])
+
+[sub_resource type="Resource" id="Resource_esspu"]
+script = ExtResource("1_e8f8s")
+name = &"Panicking"
+beats = Array[Dictionary]([{
+"bend": 2.0,
+"end": 5.0,
+"gain": 69.0,
+"gap": 0.0,
+"join": "catch",
+"ms": 110.0,
+"shake": 0.0,
+"start": 1.0,
+"v": "uh"
+}, {
+"bend": 2.0,
+"end": 2.0,
+"gain": 82.0,
+"gap": 14.0,
+"join": "catch",
+"ms": 142.0,
+"shake": 0.0,
+"start": 5.0,
+"v": "eh"
+}, {
+"bend": 1.0,
+"end": 8.0,
+"gain": 72.0,
+"gap": 13.0,
+"join": "catch",
+"ms": 142.0,
+"shake": 0.0,
+"start": 4.0,
+"v": "ih"
+}, {
+"bend": 3.0,
+"end": 3.0,
+"gain": 100.0,
+"gap": 28.0,
+"join": "catch",
+"ms": 375.0,
+"shake": 65.0,
+"start": 8.0,
+"v": "ah"
+}])
+
+[sub_resource type="Resource" id="Resource_eavo3"]
+script = ExtResource("1_e8f8s")
+name = &"Pleading"
+beats = Array[Dictionary]([{
+"bend": 1.0,
+"end": 6.0,
+"gain": 70.0,
+"gap": 0.0,
+"join": "soft",
+"ms": 159.0,
+"shake": 0.0,
+"start": 2.0,
+"v": "ih"
+}, {
+"bend": 2.0,
+"end": 0.0,
+"gain": 92.0,
+"gap": -53.0,
+"join": "glide",
+"ms": 451.0,
+"shake": 37.0,
+"start": 6.0,
+"v": "eh"
+}, {
+"bend": -2.0,
+"end": 3.0,
+"gain": 56.0,
+"gap": -46.0,
+"join": "glide",
+"ms": 265.0,
+"shake": 0.0,
+"start": 0.0,
+"v": "ooh"
+}])
+
+[sub_resource type="Resource" id="Resource_2nww6"]
+script = ExtResource("1_e8f8s")
+name = &"Relieved"
+beats = Array[Dictionary]([{
+"bend": 1.0,
+"end": 1.0,
+"gain": 79.0,
+"gap": 0.0,
+"join": "air",
+"ms": 270.0,
+"shake": 0.0,
+"start": 3.0,
+"v": "ah"
+}, {
+"bend": 0.0,
+"end": -3.0,
+"gain": 55.0,
+"gap": -68.0,
+"join": "glide",
+"ms": 309.0,
+"shake": 0.0,
+"start": 1.0,
+"v": "oh"
+}, {
+"bend": 0.0,
+"end": -6.0,
+"gain": 33.0,
+"gap": -62.0,
+"join": "air",
+"ms": 382.0,
+"shake": 0.0,
+"start": -3.0,
+"v": "uh"
+}])
+
+[sub_resource type="Resource" id="Resource_xknq7"]
+script = ExtResource("1_e8f8s")
+name = &"Startled"
+beats = Array[Dictionary]([{
+"bend": 3.0,
+"end": 9.0,
+"gain": 98.0,
+"gap": 0.0,
+"join": "catch",
+"ms": 225.0,
+"shake": 0.0,
+"start": -2.0,
+"v": "uh"
+}])
+
+[sub_resource type="Resource" id="Resource_v8btd"]
+script = ExtResource("1_e8f8s")
+name = &"Terrified"
+beats = Array[Dictionary]([{
+"bend": 1.0,
+"end": 8.0,
+"gain": 63.0,
+"gap": 0.0,
+"join": "catch",
+"ms": 126.0,
+"shake": 0.0,
+"start": 0.0,
+"v": "ih"
+}, {
+"bend": 3.0,
+"end": 4.0,
+"gain": 97.0,
+"gap": -56.0,
+"join": "glide",
+"ms": 1050.0,
+"shake": 94.0,
+"start": 8.0,
+"v": "ah"
+}, {
+"bend": 0.0,
+"end": -1.0,
+"gain": 48.0,
+"gap": -68.0,
+"join": "air",
+"ms": 260.0,
+"shake": 63.0,
+"start": 5.0,
+"v": "uh"
+}])
+
+[resource]
+script = ExtResource("2_y00lg")
+bank_id = "bef72c19a42e693fe67f98630a97a269"
+slots = {
+"slot-01": {
+"bases": {
+"high": 206.76637660898206,
+"normal": 138.0
+},
+"defaults": {
+"attack": 17,
+"blend": 40,
+"length": 147,
+"pitchCents": 0,
+"rate": 100,
+"release": 38,
+"variation": 54,
+"vibDepth": 9,
+"vibRate": 2.2
+},
+"id": "slot-01",
+"label": "Robin",
+"samples": {
+"high-ah": ExtResource("3_cq6xa"),
+"high-ee": ExtResource("4_l2wvu"),
+"high-eh": ExtResource("5_l12qd"),
+"high-ih": ExtResource("6_vue2r"),
+"high-mm": ExtResource("7_fyxxg"),
+"high-oh": ExtResource("8_qbxl8"),
+"high-ooh": ExtResource("9_hxpll"),
+"high-uh": ExtResource("10_4fkm4"),
+"normal-ah": ExtResource("11_3ynqt"),
+"normal-ee": ExtResource("12_i31xc"),
+"normal-eh": ExtResource("13_1cu4a"),
+"normal-ih": ExtResource("14_iim6w"),
+"normal-mm": ExtResource("15_2lx3h"),
+"normal-oh": ExtResource("16_3f0wv"),
+"normal-ooh": ExtResource("17_poubu"),
+"normal-uh": ExtResource("18_ayl7s")
+},
+"seed": 7910,
+"seeds": {
+"high-ah": 1225693604,
+"high-ee": 1845773959,
+"high-eh": 1627664912,
+"high-ih": 1224413676,
+"high-mm": 1173389271,
+"high-oh": 1291126794,
+"high-ooh": 2309974393,
+"high-uh": 1093444128,
+"normal-ah": 3813968782,
+"normal-ee": 3226060569,
+"normal-eh": 3410614378,
+"normal-ih": 3278364902,
+"normal-mm": 3898445257,
+"normal-oh": 3747152496,
+"normal-ooh": 3140461735,
+"normal-uh": 3950058042
+},
+"synth_version": 2,
+"voice": {
+"air": 8,
+"clarity": 95,
+"pitch": 138,
+"rasp": 38,
+"tract": 103
+}
+},
+"slot-02": {
+"bases": {
+"high": 164.81377845643496,
+"normal": 110.0
+},
+"defaults": {
+"attack": 24,
+"blend": 44,
+"length": 166,
+"pitchCents": 0,
+"rate": 101,
+"release": 61,
+"variation": 51,
+"vibDepth": 33,
+"vibRate": 5.3
+},
+"id": "slot-02",
+"label": "Sage",
+"samples": {
+"high-ah": ExtResource("19_kba1r"),
+"high-ee": ExtResource("20_rbewr"),
+"high-eh": ExtResource("21_1srjn"),
+"high-ih": ExtResource("22_kjigf"),
+"high-mm": ExtResource("23_6khww"),
+"high-oh": ExtResource("24_2djtn"),
+"high-ooh": ExtResource("25_w4g7o"),
+"high-uh": ExtResource("26_vkckh"),
+"normal-ah": ExtResource("27_if0c0"),
+"normal-ee": ExtResource("28_bcsqk"),
+"normal-eh": ExtResource("29_1ri2q"),
+"normal-ih": ExtResource("30_w6hsv"),
+"normal-mm": ExtResource("31_olnm2"),
+"normal-oh": ExtResource("32_sfvob"),
+"normal-ooh": ExtResource("33_gkqec"),
+"normal-uh": ExtResource("34_lpmck")
+},
+"seed": 7914,
+"seeds": {
+"high-ah": 216865015,
+"high-ee": 803493300,
+"high-eh": 618939491,
+"high-ih": 755028751,
+"high-mm": 670552276,
+"high-oh": 150151897,
+"high-ooh": 2915152460,
+"high-uh": 84615539,
+"normal-ah": 2950604373,
+"normal-ee": 2731803778,
+"normal-eh": 2815691873,
+"normal-ih": 2951884301,
+"normal-mm": 2330420850,
+"normal-oh": 2750258683,
+"normal-ooh": 2686179126,
+"normal-uh": 2281471089
+},
+"synth_version": 2,
+"voice": {
+"air": 5,
+"clarity": 85,
+"pitch": 110,
+"rasp": 22,
+"tract": 105
+}
+},
+"slot-03": {
+"bases": {
+"high": 289.17326583719955,
+"normal": 193.0
+},
+"defaults": {
+"attack": 23,
+"blend": 26,
+"length": 196,
+"pitchCents": 0,
+"rate": 93,
+"release": 56,
+"variation": 52,
+"vibDepth": 20,
+"vibRate": 3.8
+},
+"id": "slot-03",
+"label": "Reed",
+"samples": {
+"high-ah": ExtResource("35_gsbhq"),
+"high-ee": ExtResource("36_422fa"),
+"high-eh": ExtResource("37_m87mt"),
+"high-ih": ExtResource("38_q3dbl"),
+"high-mm": ExtResource("39_i0jnp"),
+"high-oh": ExtResource("40_5qx6g"),
+"high-ooh": ExtResource("41_ft1ld"),
+"high-uh": ExtResource("42_wxdsk"),
+"normal-ah": ExtResource("43_l0n7i"),
+"normal-ee": ExtResource("44_vuc53"),
+"normal-eh": ExtResource("45_2px4e"),
+"normal-ih": ExtResource("46_nc0hs"),
+"normal-mm": ExtResource("47_0ppxo"),
+"normal-oh": ExtResource("48_kt3of"),
+"normal-ooh": ExtResource("49_sv3ud"),
+"normal-uh": ExtResource("50_o88um")
+},
+"seed": 7908,
+"seeds": {
+"high-ah": 2571722192,
+"high-ee": 1985093907,
+"high-eh": 2169647716,
+"high-ih": 2033558456,
+"high-mm": 2118034931,
+"high-oh": 2638435310,
+"high-ooh": 419745245,
+"high-uh": 2709194548,
+"normal-ah": 871540237,
+"normal-ee": 384297738,
+"normal-eh": 199743929,
+"normal-ih": 870260309,
+"normal-mm": 785680666,
+"normal-oh": 668531523,
+"normal-ooh": 3818925438,
+"normal-uh": 739290761
+},
+"synth_version": 2,
+"voice": {
+"air": 13,
+"clarity": 63,
+"pitch": 193,
+"rasp": 40,
+"tract": 101
+}
+},
+"slot-04": {
+"bases": {
+"high": 326.6309427591166,
+"normal": 218.0
+},
+"defaults": {
+"attack": 30,
+"blend": 29,
+"length": 180,
+"pitchCents": 0,
+"rate": 88,
+"release": 56,
+"variation": 47,
+"vibDepth": 19,
+"vibRate": 2.1
+},
+"id": "slot-04",
+"label": "Sky",
+"samples": {
+"high-ah": ExtResource("51_rbvyy"),
+"high-ee": ExtResource("52_kg87x"),
+"high-eh": ExtResource("53_o1li1"),
+"high-ih": ExtResource("54_2mrud"),
+"high-mm": ExtResource("55_ina8j"),
+"high-oh": ExtResource("56_ibjvp"),
+"high-ooh": ExtResource("57_e6chd"),
+"high-uh": ExtResource("58_exjmc"),
+"normal-ah": ExtResource("59_g3kio"),
+"normal-ee": ExtResource("60_gk4fm"),
+"normal-eh": ExtResource("61_3x3gc"),
+"normal-ih": ExtResource("62_wk11w"),
+"normal-mm": ExtResource("63_f01er"),
+"normal-oh": ExtResource("64_w1jyn"),
+"normal-ooh": ExtResource("65_walv7"),
+"normal-uh": ExtResource("66_hu2mu")
+},
+"seed": 7911,
+"seeds": {
+"high-ah": 3579920846,
+"high-ee": 2992115801,
+"high-eh": 3176669610,
+"high-ih": 3044316966,
+"high-mm": 3664500489,
+"high-oh": 3513104560,
+"high-ooh": 2234733799,
+"high-uh": 3716113274,
+"normal-ah": 1558202959,
+"normal-ee": 1339402364,
+"normal-eh": 1423290459,
+"normal-ih": 1020039223,
+"normal-mm": 1472343388,
+"normal-oh": 1488826817,
+"normal-ooh": 2174822260,
+"normal-uh": 889069675
+},
+"synth_version": 2,
+"voice": {
+"air": 26,
+"clarity": 72,
+"pitch": 218,
+"rasp": 17,
+"tract": 86
+}
+},
+"slot-05": {
+"bases": {
+"high": 202.27145537835202,
+"normal": 135.0
+},
+"defaults": {
+"attack": 17,
+"blend": 30,
+"length": 144,
+"pitchCents": 0,
+"rate": 114,
+"release": 54,
+"variation": 41,
+"vibDepth": 13,
+"vibRate": 4.9
+},
+"id": "slot-05",
+"label": "Fern",
+"samples": {
+"high-ah": ExtResource("67_h0f6t"),
+"high-ee": ExtResource("68_ls1so"),
+"high-eh": ExtResource("69_5nhuk"),
+"high-ih": ExtResource("70_o5lbp"),
+"high-mm": ExtResource("71_lfevq"),
+"high-oh": ExtResource("72_xa5e0"),
+"high-ooh": ExtResource("73_eg8bl"),
+"high-uh": ExtResource("74_b38pj"),
+"normal-ah": ExtResource("75_c0lte"),
+"normal-ee": ExtResource("76_ej7ux"),
+"normal-eh": ExtResource("77_conl8"),
+"normal-ih": ExtResource("78_ee8vd"),
+"normal-mm": ExtResource("79_38aur"),
+"normal-oh": ExtResource("80_npsqp"),
+"normal-ooh": ExtResource("81_y8ctj"),
+"normal-uh": ExtResource("82_37543")
+},
+"seed": 7912,
+"seeds": {
+"high-ah": 1854712884,
+"high-ee": 1401025623,
+"high-eh": 1182916576,
+"high-ih": 1853329788,
+"high-mm": 1802408551,
+"high-oh": 1920146074,
+"high-ooh": 522625577,
+"high-uh": 1717240528,
+"normal-ah": 2522657213,
+"normal-ee": 3109182330,
+"normal-eh": 2924628521,
+"normal-ih": 2521274117,
+"normal-mm": 2436797642,
+"normal-oh": 2319648499,
+"normal-ooh": 1083190990,
+"normal-uh": 2385184857
+},
+"synth_version": 2,
+"voice": {
+"air": 26,
+"clarity": 88,
+"pitch": 135,
+"rasp": 13,
+"tract": 106
+}
+},
+"slot-06": {
+"bases": {
+"high": 307.1529507597197,
+"normal": 205.0
+},
+"defaults": {
+"attack": 29,
+"blend": 42,
+"length": 158,
+"pitchCents": 0,
+"rate": 98,
+"release": 63,
+"variation": 52,
+"vibDepth": 20,
+"vibRate": 5.4
+},
+"id": "slot-06",
+"label": "Ash",
+"samples": {
+"high-ah": ExtResource("83_4a26j"),
+"high-ee": ExtResource("84_u7ntr"),
+"high-eh": ExtResource("85_au78h"),
+"high-ih": ExtResource("86_vad3q"),
+"high-mm": ExtResource("87_68sj0"),
+"high-oh": ExtResource("88_ckfua"),
+"high-ooh": ExtResource("89_vy51g"),
+"high-uh": ExtResource("90_wqd8e"),
+"normal-ah": ExtResource("91_xunia"),
+"normal-ee": ExtResource("92_f0lrc"),
+"normal-eh": ExtResource("93_ffr4k"),
+"normal-ih": ExtResource("94_2x0l8"),
+"normal-mm": ExtResource("95_j6cgm"),
+"normal-oh": ExtResource("96_46ef5"),
+"normal-ooh": ExtResource("97_nurfk"),
+"normal-uh": ExtResource("98_n5mxd")
+},
+"seed": 7913,
+"seeds": {
+"high-ah": 3098979598,
+"high-ee": 2511071385,
+"high-eh": 2695625194,
+"high-ih": 2563375718,
+"high-mm": 3183456073,
+"high-oh": 3032163312,
+"high-ooh": 615145767,
+"high-uh": 3235068858,
+"normal-ah": 3686828096,
+"normal-ee": 4173967427,
+"normal-eh": 63553940,
+"normal-ih": 4222431976,
+"normal-mm": 11941155,
+"normal-oh": 3753644382,
+"normal-ooh": 1830250989,
+"normal-uh": 3819077572
+},
+"synth_version": 2,
+"voice": {
+"air": 13,
+"clarity": 68,
+"pitch": 205,
+"rasp": 34,
+"tract": 92
+}
+}
+}
+reactions = {
+"Alarmed": SubResource("Resource_k5te1"),
+"Celebrating": SubResource("Resource_pdpuv"),
+"Complaining": SubResource("Resource_c6s3g"),
+"Confused": SubResource("Resource_wmnyp"),
+"Frustrated": SubResource("Resource_1w7ke"),
+"Hurt": SubResource("Resource_3txmk"),
+"Panicking": SubResource("Resource_esspu"),
+"Pleading": SubResource("Resource_eavo3"),
+"Relieved": SubResource("Resource_2nww6"),
+"Startled": SubResource("Resource_xknq7"),
+"Terrified": SubResource("Resource_v8btd")
+}

@@ -1,0 +1,59 @@
+{
+  "id": "slot-01",
+  "voice": {
+    "generatorVersion": 1,
+    "identitySeed": 7910,
+    "pitch": 138,
+    "tract": 103,
+    "rate": 100,
+    "length": 147,
+    "clarity": 95,
+    "air": 8,
+    "rasp": 38,
+    "variation": 54,
+    "vibRate": 2.2,
+    "vibDepth": 9,
+    "attack": 17,
+    "release": 38,
+    "blend": 40
+  },
+  "sources": {
+    "normal": {
+      "baseHz": 138,
+      "sampleSeeds": {
+        "ah": 3813968782,
+        "eh": 3410614378,
+        "ee": 3226060569,
+        "oh": 3747152496,
+        "ooh": 3140461735,
+        "uh": 3950058042,
+        "ih": 3278364902,
+        "mm": 3898445257
+      }
+    },
+    "high": {
+      "baseHz": 206.76637660898206,
+      "sampleSeeds": {
+        "ah": 1225693604,
+        "eh": 1627664912,
+        "ee": 1845773959,
+        "oh": 1291126794,
+        "ooh": 2309974393,
+        "uh": 1093444128,
+        "ih": 1224413676,
+        "mm": 1173389271
+      }
+    }
+  },
+  "defaults": {
+    "pitchCents": 0,
+    "rate": 100,
+    "length": 147,
+    "variation": 54,
+    "vibRate": 2.2,
+    "vibDepth": 9,
+    "attack": 17,
+    "release": 38,
+    "blend": 40
+  }
+}

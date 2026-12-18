@@ -1,0 +1,654 @@
+[gd_resource type="Resource" script_class="MumblishBankRecipe" format=3 uid="uid://4fcp34q70sk7"]
+
+[ext_resource type="Script" uid="uid://dwlhphwuf3doq" path="res://addons/mumblish/runtime/reaction.gd" id="1_khw05"]
+[ext_resource type="Script" uid="uid://y16ty188utbr" path="res://addons/mumblish/editor/recipe.gd" id="2_djlns"]
+
+[sub_resource type="Resource" id="Resource_k5te1"]
+script = ExtResource("1_khw05")
+name = &"Alarmed"
+beats = Array[Dictionary]([{
+"bend": 1.0,
+"end": 6.0,
+"gain": 64.0,
+"gap": 0.0,
+"join": "catch",
+"ms": 115.0,
+"shake": 0.0,
+"start": 3.0,
+"v": "ah"
+}, {
+"bend": 2.0,
+"end": 8.0,
+"gain": 76.0,
+"gap": 32.0,
+"join": "catch",
+"ms": 145.0,
+"shake": 0.0,
+"start": 5.0,
+"v": "ah"
+}, {
+"bend": 4.0,
+"end": 5.0,
+"gain": 99.0,
+"gap": 38.0,
+"join": "catch",
+"ms": 352.0,
+"shake": 22.0,
+"start": 7.0,
+"v": "ah"
+}])
+
+[sub_resource type="Resource" id="Resource_pdpuv"]
+script = ExtResource("1_khw05")
+name = &"Celebrating"
+beats = Array[Dictionary]([{
+"bend": -1.0,
+"end": 5.0,
+"gain": 71.0,
+"gap": 0.0,
+"join": "soft",
+"ms": 192.0,
+"shake": 0.0,
+"start": 1.0,
+"v": "ooh"
+}, {
+"bend": 2.0,
+"end": 9.0,
+"gain": 87.0,
+"gap": -45.0,
+"join": "glide",
+"ms": 227.0,
+"shake": 0.0,
+"start": 4.0,
+"v": "ee"
+}, {
+"bend": 3.0,
+"end": 3.0,
+"gain": 93.0,
+"gap": 58.0,
+"join": "catch",
+"ms": 448.0,
+"shake": 12.0,
+"start": 8.0,
+"v": "ooh"
+}])
+
+[sub_resource type="Resource" id="Resource_c6s3g"]
+script = ExtResource("1_khw05")
+name = &"Complaining"
+beats = Array[Dictionary]([{
+"bend": 3.0,
+"end": -2.0,
+"gain": 91.0,
+"gap": 0.0,
+"join": "soft",
+"ms": 342.0,
+"shake": 0.0,
+"start": 3.0,
+"v": "oh"
+}, {
+"bend": 0.0,
+"end": 2.0,
+"gain": 60.0,
+"gap": 25.0,
+"join": "soft",
+"ms": 135.0,
+"shake": 0.0,
+"start": -1.0,
+"v": "ih"
+}, {
+"bend": -1.0,
+"end": -3.0,
+"gain": 81.0,
+"gap": -16.0,
+"join": "glide",
+"ms": 392.0,
+"shake": 0.0,
+"start": 3.0,
+"v": "ah"
+}])
+
+[sub_resource type="Resource" id="Resource_wmnyp"]
+script = ExtResource("1_khw05")
+name = &"Confused"
+beats = Array[Dictionary]([{
+"bend": -1.0,
+"end": -4.0,
+"gain": 55.0,
+"gap": 0.0,
+"join": "soft",
+"ms": 245.0,
+"shake": 0.0,
+"start": -2.0,
+"v": "mm"
+}, {
+"bend": -2.0,
+"end": 6.0,
+"gain": 78.0,
+"gap": -55.0,
+"join": "glide",
+"ms": 320.0,
+"shake": 0.0,
+"start": -3.0,
+"v": "eh"
+}])
+
+[sub_resource type="Resource" id="Resource_1w7ke"]
+script = ExtResource("1_khw05")
+name = &"Frustrated"
+beats = Array[Dictionary]([{
+"bend": -2.0,
+"end": 1.0,
+"gain": 60.0,
+"gap": 0.0,
+"join": "soft",
+"ms": 168.0,
+"shake": 0.0,
+"start": -2.0,
+"v": "mm"
+}, {
+"bend": 1.0,
+"end": -6.0,
+"gain": 99.0,
+"gap": -18.0,
+"join": "catch",
+"ms": 385.0,
+"shake": 30.0,
+"start": 5.0,
+"v": "uh"
+}])
+
+[sub_resource type="Resource" id="Resource_3txmk"]
+script = ExtResource("1_khw05")
+name = &"Hurt"
+beats = Array[Dictionary]([{
+"bend": 0.0,
+"end": 1.0,
+"gain": 98.0,
+"gap": 0.0,
+"join": "catch",
+"ms": 117.0,
+"shake": 0.0,
+"start": 6.0,
+"v": "ah"
+}, {
+"bend": -2.0,
+"end": -6.0,
+"gain": 54.0,
+"gap": -23.0,
+"join": "glide",
+"ms": 258.0,
+"shake": 35.0,
+"start": 1.0,
+"v": "mm"
+}])
+
+[sub_resource type="Resource" id="Resource_esspu"]
+script = ExtResource("1_khw05")
+name = &"Panicking"
+beats = Array[Dictionary]([{
+"bend": 2.0,
+"end": 5.0,
+"gain": 69.0,
+"gap": 0.0,
+"join": "catch",
+"ms": 110.0,
+"shake": 0.0,
+"start": 1.0,
+"v": "uh"
+}, {
+"bend": 2.0,
+"end": 2.0,
+"gain": 82.0,
+"gap": 14.0,
+"join": "catch",
+"ms": 142.0,
+"shake": 0.0,
+"start": 5.0,
+"v": "eh"
+}, {
+"bend": 1.0,
+"end": 8.0,
+"gain": 72.0,
+"gap": 13.0,
+"join": "catch",
+"ms": 142.0,
+"shake": 0.0,
+"start": 4.0,
+"v": "ih"
+}, {
+"bend": 3.0,
+"end": 3.0,
+"gain": 100.0,
+"gap": 28.0,
+"join": "catch",
+"ms": 375.0,
+"shake": 65.0,
+"start": 8.0,
+"v": "ah"
+}])
+
+[sub_resource type="Resource" id="Resource_eavo3"]
+script = ExtResource("1_khw05")
+name = &"Pleading"
+beats = Array[Dictionary]([{
+"bend": 1.0,
+"end": 6.0,
+"gain": 70.0,
+"gap": 0.0,
+"join": "soft",
+"ms": 159.0,
+"shake": 0.0,
+"start": 2.0,
+"v": "ih"
+}, {
+"bend": 2.0,
+"end": 0.0,
+"gain": 92.0,
+"gap": -53.0,
+"join": "glide",
+"ms": 451.0,
+"shake": 37.0,
+"start": 6.0,
+"v": "eh"
+}, {
+"bend": -2.0,
+"end": 3.0,
+"gain": 56.0,
+"gap": -46.0,
+"join": "glide",
+"ms": 265.0,
+"shake": 0.0,
+"start": 0.0,
+"v": "ooh"
+}])
+
+[sub_resource type="Resource" id="Resource_2nww6"]
+script = ExtResource("1_khw05")
+name = &"Relieved"
+beats = Array[Dictionary]([{
+"bend": 1.0,
+"end": 1.0,
+"gain": 79.0,
+"gap": 0.0,
+"join": "air",
+"ms": 270.0,
+"shake": 0.0,
+"start": 3.0,
+"v": "ah"
+}, {
+"bend": 0.0,
+"end": -3.0,
+"gain": 55.0,
+"gap": -68.0,
+"join": "glide",
+"ms": 309.0,
+"shake": 0.0,
+"start": 1.0,
+"v": "oh"
+}, {
+"bend": 0.0,
+"end": -6.0,
+"gain": 33.0,
+"gap": -62.0,
+"join": "air",
+"ms": 382.0,
+"shake": 0.0,
+"start": -3.0,
+"v": "uh"
+}])
+
+[sub_resource type="Resource" id="Resource_xknq7"]
+script = ExtResource("1_khw05")
+name = &"Startled"
+beats = Array[Dictionary]([{
+"bend": 3.0,
+"end": 9.0,
+"gain": 98.0,
+"gap": 0.0,
+"join": "catch",
+"ms": 225.0,
+"shake": 0.0,
+"start": -2.0,
+"v": "uh"
+}])
+
+[sub_resource type="Resource" id="Resource_v8btd"]
+script = ExtResource("1_khw05")
+name = &"Terrified"
+beats = Array[Dictionary]([{
+"bend": 1.0,
+"end": 8.0,
+"gain": 63.0,
+"gap": 0.0,
+"join": "catch",
+"ms": 126.0,
+"shake": 0.0,
+"start": 0.0,
+"v": "ih"
+}, {
+"bend": 3.0,
+"end": 4.0,
+"gain": 97.0,
+"gap": -56.0,
+"join": "glide",
+"ms": 1050.0,
+"shake": 94.0,
+"start": 8.0,
+"v": "ah"
+}, {
+"bend": 0.0,
+"end": -1.0,
+"gain": 48.0,
+"gap": -68.0,
+"join": "air",
+"ms": 260.0,
+"shake": 63.0,
+"start": 5.0,
+"v": "uh"
+}])
+
+[resource]
+script = ExtResource("2_djlns")
+bank_id = "bef72c19a42e693fe67f98630a97a269"
+bank_seed = 7910
+slots = Array[Dictionary]([{
+&"bases": {
+"high": 206.76637660898206,
+"normal": 138.0
+},
+&"defaults": {
+"attack": 17,
+"blend": 40,
+"length": 147,
+"pitchCents": 0,
+"rate": 100,
+"release": 38,
+"variation": 54,
+"vibDepth": 9,
+"vibRate": 2.2
+},
+"id": "slot-01",
+"label": "Robin",
+"locked": false,
+"roll": 0,
+&"seed": 7910,
+&"seeds": {
+"high-ah": 1225693604,
+"high-ee": 1845773959,
+"high-eh": 1627664912,
+"high-ih": 1224413676,
+"high-mm": 1173389271,
+"high-oh": 1291126794,
+"high-ooh": 2309974393,
+"high-uh": 1093444128,
+"normal-ah": 3813968782,
+"normal-ee": 3226060569,
+"normal-eh": 3410614378,
+"normal-ih": 3278364902,
+"normal-mm": 3898445257,
+"normal-oh": 3747152496,
+"normal-ooh": 3140461735,
+"normal-uh": 3950058042
+},
+&"voice": {
+"air": 8,
+"clarity": 95,
+"pitch": 138,
+"rasp": 38,
+"tract": 103
+}
+}, {
+&"bases": {
+"high": 164.81377845643496,
+"normal": 110.0
+},
+&"defaults": {
+"attack": 24,
+"blend": 44,
+"length": 166,
+"pitchCents": 0,
+"rate": 101,
+"release": 61,
+"variation": 51,
+"vibDepth": 33,
+"vibRate": 5.3
+},
+"id": "slot-02",
+"label": "Sage",
+"locked": false,
+"roll": 0,
+&"seed": 7914,
+&"seeds": {
+"high-ah": 216865015,
+"high-ee": 803493300,
+"high-eh": 618939491,
+"high-ih": 755028751,
+"high-mm": 670552276,
+"high-oh": 150151897,
+"high-ooh": 2915152460,
+"high-uh": 84615539,
+"normal-ah": 2950604373,
+"normal-ee": 2731803778,
+"normal-eh": 2815691873,
+"normal-ih": 2951884301,
+"normal-mm": 2330420850,
+"normal-oh": 2750258683,
+"normal-ooh": 2686179126,
+"normal-uh": 2281471089
+},
+&"voice": {
+"air": 5,
+"clarity": 85,
+"pitch": 110,
+"rasp": 22,
+"tract": 105
+}
+}, {
+&"bases": {
+"high": 289.17326583719955,
+"normal": 193.0
+},
+&"defaults": {
+"attack": 23,
+"blend": 26,
+"length": 196,
+"pitchCents": 0,
+"rate": 93,
+"release": 56,
+"variation": 52,
+"vibDepth": 20,
+"vibRate": 3.8
+},
+"id": "slot-03",
+"label": "Reed",
+"locked": false,
+"roll": 0,
+&"seed": 7908,
+&"seeds": {
+"high-ah": 2571722192,
+"high-ee": 1985093907,
+"high-eh": 2169647716,
+"high-ih": 2033558456,
+"high-mm": 2118034931,
+"high-oh": 2638435310,
+"high-ooh": 419745245,
+"high-uh": 2709194548,
+"normal-ah": 871540237,
+"normal-ee": 384297738,
+"normal-eh": 199743929,
+"normal-ih": 870260309,
+"normal-mm": 785680666,
+"normal-oh": 668531523,
+"normal-ooh": 3818925438,
+"normal-uh": 739290761
+},
+&"voice": {
+"air": 13,
+"clarity": 63,
+"pitch": 193,
+"rasp": 40,
+"tract": 101
+}
+}, {
+&"bases": {
+"high": 326.6309427591166,
+"normal": 218.0
+},
+&"defaults": {
+"attack": 30,
+"blend": 29,
+"length": 180,
+"pitchCents": 0,
+"rate": 88,
+"release": 56,
+"variation": 47,
+"vibDepth": 19,
+"vibRate": 2.1
+},
+"id": "slot-04",
+"label": "Sky",
+"locked": false,
+"roll": 0,
+&"seed": 7911,
+&"seeds": {
+"high-ah": 3579920846,
+"high-ee": 2992115801,
+"high-eh": 3176669610,
+"high-ih": 3044316966,
+"high-mm": 3664500489,
+"high-oh": 3513104560,
+"high-ooh": 2234733799,
+"high-uh": 3716113274,
+"normal-ah": 1558202959,
+"normal-ee": 1339402364,
+"normal-eh": 1423290459,
+"normal-ih": 1020039223,
+"normal-mm": 1472343388,
+"normal-oh": 1488826817,
+"normal-ooh": 2174822260,
+"normal-uh": 889069675
+},
+&"voice": {
+"air": 26,
+"clarity": 72,
+"pitch": 218,
+"rasp": 17,
+"tract": 86
+}
+}, {
+&"bases": {
+"high": 202.27145537835202,
+"normal": 135.0
+},
+&"defaults": {
+"attack": 17,
+"blend": 30,
+"length": 144,
+"pitchCents": 0,
+"rate": 114,
+"release": 54,
+"variation": 41,
+"vibDepth": 13,
+"vibRate": 4.9
+},
+"id": "slot-05",
+"label": "Fern",
+"locked": false,
+"roll": 0,
+&"seed": 7912,
+&"seeds": {
+"high-ah": 1854712884,
+"high-ee": 1401025623,
+"high-eh": 1182916576,
+"high-ih": 1853329788,
+"high-mm": 1802408551,
+"high-oh": 1920146074,
+"high-ooh": 522625577,
+"high-uh": 1717240528,
+"normal-ah": 2522657213,
+"normal-ee": 3109182330,
+"normal-eh": 2924628521,
+"normal-ih": 2521274117,
+"normal-mm": 2436797642,
+"normal-oh": 2319648499,
+"normal-ooh": 1083190990,
+"normal-uh": 2385184857
+},
+&"voice": {
+"air": 26,
+"clarity": 88,
+"pitch": 135,
+"rasp": 13,
+"tract": 106
+}
+}, {
+&"bases": {
+"high": 307.1529507597197,
+"normal": 205.0
+},
+&"defaults": {
+"attack": 29,
+"blend": 42,
+"length": 158,
+"pitchCents": 0,
+"rate": 98,
+"release": 63,
+"variation": 52,
+"vibDepth": 20,
+"vibRate": 5.4
+},
+"id": "slot-06",
+"label": "Ash",
+"locked": false,
+"roll": 0,
+&"seed": 7913,
+&"seeds": {
+"high-ah": 3098979598,
+"high-ee": 2511071385,
+"high-eh": 2695625194,
+"high-ih": 2563375718,
+"high-mm": 3183456073,
+"high-oh": 3032163312,
+"high-ooh": 615145767,
+"high-uh": 3235068858,
+"normal-ah": 3686828096,
+"normal-ee": 4173967427,
+"normal-eh": 63553940,
+"normal-ih": 4222431976,
+"normal-mm": 11941155,
+"normal-oh": 3753644382,
+"normal-ooh": 1830250989,
+"normal-uh": 3819077572
+},
+&"voice": {
+"air": 13,
+"clarity": 68,
+"pitch": 205,
+"rasp": 34,
+"tract": 92
+}
+}])
+next_id = 7
+reactions = {
+"Alarmed": SubResource("Resource_k5te1"),
+"Celebrating": SubResource("Resource_pdpuv"),
+"Complaining": SubResource("Resource_c6s3g"),
+"Confused": SubResource("Resource_wmnyp"),
+"Frustrated": SubResource("Resource_1w7ke"),
+"Hurt": SubResource("Resource_3txmk"),
+"Panicking": SubResource("Resource_esspu"),
+"Pleading": SubResource("Resource_eavo3"),
+"Relieved": SubResource("Resource_2nww6"),
+"Startled": SubResource("Resource_xknq7"),
+"Terrified": SubResource("Resource_v8btd")
+}
+destination = "res://demo/cast.tres"
+baked = {
+"slot-01": "[2,7910,{\"air\":8,\"clarity\":95,\"pitch\":138,\"rasp\":38,\"tract\":103},{\"attack\":17,\"blend\":40,\"length\":147,\"pitchCents\":0,\"rate\":100,\"release\":38,\"variation\":54,\"vibDepth\":9,\"vibRate\":2.2},{\"high-ah\":1225693604,\"high-ee\":1845773959,\"high-eh\":1627664912,\"high-ih\":1224413676,\"high-mm\":1173389271,\"high-oh\":1291126794,\"high-ooh\":2309974393,\"high-uh\":1093444128,\"normal-ah\":3813968782,\"normal-ee\":3226060569,\"normal-eh\":3410614378,\"normal-ih\":3278364902,\"normal-mm\":3898445257,\"normal-oh\":3747152496,\"normal-ooh\":3140461735,\"normal-uh\":3950058042}]",
+"slot-02": "[2,7914,{\"air\":5,\"clarity\":85,\"pitch\":110,\"rasp\":22,\"tract\":105},{\"attack\":24,\"blend\":44,\"length\":166,\"pitchCents\":0,\"rate\":101,\"release\":61,\"variation\":51,\"vibDepth\":33,\"vibRate\":5.3},{\"high-ah\":216865015,\"high-ee\":803493300,\"high-eh\":618939491,\"high-ih\":755028751,\"high-mm\":670552276,\"high-oh\":150151897,\"high-ooh\":2915152460,\"high-uh\":84615539,\"normal-ah\":2950604373,\"normal-ee\":2731803778,\"normal-eh\":2815691873,\"normal-ih\":2951884301,\"normal-mm\":2330420850,\"normal-oh\":2750258683,\"normal-ooh\":2686179126,\"normal-uh\":2281471089}]",
+"slot-03": "[2,7908,{\"air\":13,\"clarity\":63,\"pitch\":193,\"rasp\":40,\"tract\":101},{\"attack\":23,\"blend\":26,\"length\":196,\"pitchCents\":0,\"rate\":93,\"release\":56,\"variation\":52,\"vibDepth\":20,\"vibRate\":3.8},{\"high-ah\":2571722192,\"high-ee\":1985093907,\"high-eh\":2169647716,\"high-ih\":2033558456,\"high-mm\":2118034931,\"high-oh\":2638435310,\"high-ooh\":419745245,\"high-uh\":2709194548,\"normal-ah\":871540237,\"normal-ee\":384297738,\"normal-eh\":199743929,\"normal-ih\":870260309,\"normal-mm\":785680666,\"normal-oh\":668531523,\"normal-ooh\":3818925438,\"normal-uh\":739290761}]",
+"slot-04": "[2,7911,{\"air\":26,\"clarity\":72,\"pitch\":218,\"rasp\":17,\"tract\":86},{\"attack\":30,\"blend\":29,\"length\":180,\"pitchCents\":0,\"rate\":88,\"release\":56,\"variation\":47,\"vibDepth\":19,\"vibRate\":2.1},{\"high-ah\":3579920846,\"high-ee\":2992115801,\"high-eh\":3176669610,\"high-ih\":3044316966,\"high-mm\":3664500489,\"high-oh\":3513104560,\"high-ooh\":2234733799,\"high-uh\":3716113274,\"normal-ah\":1558202959,\"normal-ee\":1339402364,\"normal-eh\":1423290459,\"normal-ih\":1020039223,\"normal-mm\":1472343388,\"normal-oh\":1488826817,\"normal-ooh\":2174822260,\"normal-uh\":889069675}]",
+"slot-05": "[2,7912,{\"air\":26,\"clarity\":88,\"pitch\":135,\"rasp\":13,\"tract\":106},{\"attack\":17,\"blend\":30,\"length\":144,\"pitchCents\":0,\"rate\":114,\"release\":54,\"variation\":41,\"vibDepth\":13,\"vibRate\":4.9},{\"high-ah\":1854712884,\"high-ee\":1401025623,\"high-eh\":1182916576,\"high-ih\":1853329788,\"high-mm\":1802408551,\"high-oh\":1920146074,\"high-ooh\":522625577,\"high-uh\":1717240528,\"normal-ah\":2522657213,\"normal-ee\":3109182330,\"normal-eh\":2924628521,\"normal-ih\":2521274117,\"normal-mm\":2436797642,\"normal-oh\":2319648499,\"normal-ooh\":1083190990,\"normal-uh\":2385184857}]",
+"slot-06": "[2,7913,{\"air\":13,\"clarity\":68,\"pitch\":205,\"rasp\":34,\"tract\":92},{\"attack\":29,\"blend\":42,\"length\":158,\"pitchCents\":0,\"rate\":98,\"release\":63,\"variation\":52,\"vibDepth\":20,\"vibRate\":5.4},{\"high-ah\":3098979598,\"high-ee\":2511071385,\"high-eh\":2695625194,\"high-ih\":2563375718,\"high-mm\":3183456073,\"high-oh\":3032163312,\"high-ooh\":615145767,\"high-uh\":3235068858,\"normal-ah\":3686828096,\"normal-ee\":4173967427,\"normal-eh\":63553940,\"normal-ih\":4222431976,\"normal-mm\":11941155,\"normal-oh\":3753644382,\"normal-ooh\":1830250989,\"normal-uh\":3819077572}]"
+}
